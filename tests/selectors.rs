@@ -17,6 +17,11 @@ fn balance_of_selector_matches_erc20() {
 }
 
 #[test]
+fn transfer_from_selector_matches_erc20() {
+    assert_eq!(selector_hex("transferFrom(address,address,uint256)"), "23b872dd");
+}
+
+#[test]
 fn keccak_empty_input_vector() {
     let digest = keccak256(b"");
     let hex: String = digest.iter().map(|byte| format!("{:02x}", byte)).collect();
