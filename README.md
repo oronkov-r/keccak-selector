@@ -34,6 +34,8 @@ Exit codes:
 | 0 | One or more selectors printed |
 | 2 | No signatures, or an unknown flag |
 
+Exit code 2 covers usage errors; no selector is printed in that case.
+
 ## Input rules
 
 - Signatures are hashed exactly as passed, including spaces.
